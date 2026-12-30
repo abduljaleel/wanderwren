@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wanderwren.gumloft.cc/sitemap.xml
